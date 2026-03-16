@@ -1,0 +1,89 @@
+.svetafor{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+width: 100px;
+height: 300px;
+margin: auto;
+border: 2px solid black;
+border-radius: 15%;
+}
+.red{
+width: 75px;
+height: 75px;
+border: 2px solid black;
+border-radius: 50%;
+margin: auto;
+animation-name: ab;
+animation-duration: 2s;
+}
+.yellow{
+    width: 75px;
+    height: 75px;
+    border: 2px solid black;
+    border-radius: 50%;
+    margin: auto;
+animation-name: ac;
+animation-duration: 2s;
+animation-delay: 2s;
+}
+.green{
+    width: 75px;
+    height: 75px;
+    border: 2px solid black;
+    border-radius: 50%;
+    margin: auto;
+animation-name: bc;
+animation-duration: 2s;
+animation-delay: 4s;
+}
+@keyframes ab{
+0%{background-color: red;}
+}
+@keyframes ac{
+    0%{background-color: yellow;}
+}
+@keyframes bc{
+    0%{background-color: green;}
+}
+.car{
+width: 500px;
+height: 400px;
+border: 2px solid black;
+border-radius: 25%;
+display: flex;
+justify-content: space-around;
+align-items: flex-end;
+animation-name: move;
+animation-duration: 3s;
+animation-fill-mode: forwards;
+animation-delay: 5s;
+}
+.wheel{
+    transform: translateY(50px);
+}
+img{
+width: 100px;
+height: 100px;
+border-radius: 50%;
+animation-name: wheel;
+animation-duration: 3s;
+animation-fill-mode: forwards;
+animation-delay: 5s;
+}
+@keyframes move{
+0%{
+    transform: translateX(0);
+}
+100%{
+    transform: translateX(2000px);
+}
+}
+@keyframes wheel{
+    0%{
+        transform: rotate(0);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
